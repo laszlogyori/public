@@ -1,27 +1,7 @@
 {
   "text": "Szombaton tovább csökkent a 95-ös benzin országos átlagára, literenként 2 forinttal, míg a gázolaj ára változatlan maradt. A hét végére a benzin ára ismét mérséklődött, a gázolaj esetében azonban nem történt újabb árváltozás. A friss árösszesítés alapján jelenleg az alábbi országos átlagárakkal számolhatnak az autósok: 95-ös benzin: 575 Ft/liter Gázolaj: 688 Ft/liter",
-  "change": -2,
+  "change": 0,
   "prices": [
-    {
-      "date": "2026-10-10",
-      "average": 642,
-      "shell": {
-        "type": "premium-benzin-e10",
-        "price": 681.0
-      },
-      "omv": {
-        "type": "100-benzin-e5",
-        "price": 727.0
-      },
-      "mol": {
-        "type": "100-benzin-e5",
-        "price": 726.0
-      },
-      "auchan": {
-        "type": "100-benzin-e5",
-        "price": 699.0
-      }
-    },
     {
       "date": "2026-10-11",
       "average": 642,
@@ -984,6 +964,26 @@
     },
     {
       "date": "2026-11-28",
+      "average": 575,
+      "shell": {
+        "type": "premium-benzin-e10",
+        "price": 614.0
+      },
+      "omv": {
+        "type": "100-benzin-e5",
+        "price": 658.0
+      },
+      "mol": {
+        "type": "100-benzin-e5",
+        "price": 659.0
+      },
+      "auchan": {
+        "type": "100-benzin-e5",
+        "price": 632.0
+      }
+    },
+    {
+      "date": "2026-11-29",
       "average": 575,
       "shell": {
         "type": "premium-benzin-e10",
