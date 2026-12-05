@@ -1,27 +1,7 @@
 {
-  "text": "A Brent nyersolaj ára a novemberi jelentős csökkenést követően a hónap végén ismét emelkedni kezdett, és 90 dollár/hordó körüli szintre mozdult. A nemzetközi olajpiacot továbbra is a geopolitikai feszültségek és a kínálattal kapcsolatos bizonytalanságok befolyásolják.A forint a dollárral szemben továbbra is gyengébb szinten mozog, ami mérsékelheti az olajár csökkenésének hazai üzemanyagárakra gyakorolt kedvező hatását. A hazai kutakon a 95-ös benzin országos átlagára 575 forint/liter, a gázolajé pedig 688 forint/liter körül alakul. A héten a nemzetközi piaci mozgások és az árfolyam együttes hatása miatt a benzin esetében stagnálás vagy kisebb, 0–3 forintos változás várható, így az átlagár 572–578 forint/liter körül alakulhat.A gázolaj esetében a szezonálisan erősödő kereslet és a gyengébb forint miatt kisebb az esély további jelentős árcsökkenésre. A dízel ára várhatóan 685–691 forint/liter közötti sávban mozoghat. Amennyiben az olajár ismét csökkenő pályára áll, néhány forintos mérséklődés is elképzelhető, azonban a geopolitikai kockázatok és az árfolyam változása könnyen megfordíthatja a trendet.Összességében a 49. héten inkább stagnáló, kisebb mértékben változó üzemanyagárakra számíthatunk a hazai töltőállomásokon. Üzemanyagár-változás– 2026-12-04 Pénteken emelkedett a 95-ös benzin országos átlagára, literenként bruttó 4 forinttal az előző naphoz képest. A gázolaj ára eközben változatlan maradt. A hét során a hazai üzemanyagárak összességében mérsékelt változást mutattak, a mai napon azonban a benzin ára ismét felfelé mozdult. A jelenlegi országos átlagárak a következőképpen alakulnak: 95-ös benzin: 579 Ft/liter Gázolaj: 687 Ft/liter",
-  "change": 0,
+  "text": "Pénteken emelkedett a 95-ös benzin országos átlagára, literenként bruttó 4 forinttal az előző naphoz képest. A gázolaj ára eközben változatlan maradt. A hét során a hazai üzemanyagárak összességében mérsékelt változást mutattak, a mai napon azonban a benzin ára ismét felfelé mozdult. A jelenlegi országos átlagárak a következőképpen alakulnak: 95-ös benzin: 579 Ft/liter Gázolaj: 687 Ft/liter",
+  "change": 4,
   "prices": [
-    {
-      "date": "2026-10-16",
-      "average": 642,
-      "shell": {
-        "type": "premium-benzin-e10",
-        "price": 681.0
-      },
-      "omv": {
-        "type": "100-benzin-e5",
-        "price": 727.0
-      },
-      "mol": {
-        "type": "100-benzin-e5",
-        "price": 726.0
-      },
-      "auchan": {
-        "type": "100-benzin-e5",
-        "price": 699.0
-      }
-    },
     {
       "date": "2026-10-17",
       "average": 642,
@@ -985,6 +965,26 @@
     {
       "date": "2026-12-04",
       "average": 575,
+      "shell": {
+        "type": "premium-benzin-e10",
+        "price": 618.0
+      },
+      "omv": {
+        "type": "100-benzin-e5",
+        "price": 662.0
+      },
+      "mol": {
+        "type": "100-benzin-e5",
+        "price": 663.0
+      },
+      "auchan": {
+        "type": "100-benzin-e5",
+        "price": 633.0
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "average": 579,
       "shell": {
         "type": "premium-benzin-e10",
         "price": 618.0
