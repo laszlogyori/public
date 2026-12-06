@@ -1,27 +1,7 @@
 {
   "text": "Szombaton tovább emelkedett a 95-ös benzin országos átlagára, literenként bruttó 3 forinttal a pénteki értékhez képest. A gázolaj átlagára eközben bruttó 2 forinttal csökkent. A nemzetközi olajpiacon a hét végén mérséklődött a Brent nyersolaj jegyzése. A piaci hangulatot egyfelől a növekvő kínálattal és a jövő évi túlkínálattal kapcsolatos várakozások, másfelől a geopolitikai feszültségek és az olajszállítási útvonalakat érintő kockázatok alakítják. A nemzetközi jegyzések változása ugyanakkor nem jelenik meg automatikusan és azonnal a hazai töltőállomási árakban. A mai országos átlagárak így alakulnak: 95-ös benzin: 582 Ft/liter Gázolaj: 685 Ft/liter",
-  "change": 7,
+  "change": 0,
   "prices": [
-    {
-      "date": "2026-10-17",
-      "average": 642,
-      "shell": {
-        "type": "premium-benzin-e10",
-        "price": 681.0
-      },
-      "omv": {
-        "type": "100-benzin-e5",
-        "price": 727.0
-      },
-      "mol": {
-        "type": "100-benzin-e5",
-        "price": 726.0
-      },
-      "auchan": {
-        "type": "100-benzin-e5",
-        "price": 699.0
-      }
-    },
     {
       "date": "2026-10-18",
       "average": 642,
@@ -984,6 +964,26 @@
     },
     {
       "date": "2026-12-05",
+      "average": 582,
+      "shell": {
+        "type": "premium-benzin-e10",
+        "price": 621.0
+      },
+      "omv": {
+        "type": "100-benzin-e5",
+        "price": 666.0
+      },
+      "mol": {
+        "type": "100-benzin-e5",
+        "price": 667.0
+      },
+      "auchan": {
+        "type": "100-benzin-e5",
+        "price": 635.0
+      }
+    },
+    {
+      "date": "2026-12-06",
       "average": 582,
       "shell": {
         "type": "premium-benzin-e10",
