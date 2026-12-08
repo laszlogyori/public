@@ -1060,5 +1060,14 @@
     "gas": 104.1,
     "services": 105.2,
     "total": 102.0
+  },
+  {
+    "date": "2026-11",
+    "food": 98.9,
+    "clothes": 99.6,
+    "consumables": 100.9,
+    "gas": 103.1,
+    "services": 105.6,
+    "total": 102.2
   }
 ]
