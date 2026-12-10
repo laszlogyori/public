@@ -1,27 +1,7 @@
 {
-  "text": "A Brent nyersolaj jegyzési ára december elején 92–95 dollár/hordó között mozgott, az elmúlt napokban azonban ismét mérséklődött. December 7-én a jegyzés 93 dollár/hordó körül alakult. A forint árfolyama eközben tovább gyengült, a dollár ára már 341 forint körül jár, ami kedvezőtlenül hat a hazai üzemanyagárakra. A hazai kutakon a 95-ös benzin országos átlagára jelenleg 582 forint/liter, a gázolajé pedig 685 forint/liter körül alakul. A héten a mérséklődő olajár és a gyengébb forint egymás hatását részben ellensúlyozhatja. A benzin esetében ezért inkább stagnálás vagy kisebb, 0–3 forintos változás várható, az átlagár várhatóan 579–585 forint/liter között alakulhat. A gázolaj esetében a jelenlegi piaci folyamatok szintén visszafogott ármozgást vetítenek előre. A dízel ára várhatóan 682–688 forint/liter közötti sávban maradhat, jelentősebb változás nélkül. Amennyiben a Brent ára tovább csökken, és a forint árfolyama stabilizálódik, kisebb ármérséklődés is elképzelhető. Egy újabb olajár-emelkedés vagy további forintgyengülés azonban megállíthatja ezt a folyamatot. Összességében az 50. héten inkább stagnáló, legfeljebb néhány forintos üzemanyagár-változásra számíthatunk a hazai töltőállomásokon. Üzemanyagár-változás– 2026-12-09 Szerdán tovább emelkedett a 95-ös benzin országos átlagára, literenként 1 forinttal az előző naphoz képest. A gázolaj ára eközben újabb 3 forinttal csökkent. A két üzemanyagtípus árának eltérő alakulása tovább folytatódik: míg a benzin átlagára enyhén emelkedik, a gázolajé az elmúlt napokban fokozatosan mérséklődött. A mai országos átlagárak a következőképpen alakulnak: 95-ös benzin: 585 Ft/liter Gázolaj: 678 Ft/liter",
+  "text": "A Brent nyersolaj jegyzési ára december elején 92–95 dollár/hordó között mozgott, az elmúlt napokban azonban ismét mérséklődött. December 7-én a jegyzés 93 dollár/hordó körül alakult. A forint árfolyama eközben tovább gyengült, a dollár ára már 341 forint körül jár, ami kedvezőtlenül hat a hazai üzemanyagárakra. A hazai kutakon a 95-ös benzin országos átlagára jelenleg 582 forint/liter, a gázolajé pedig 685 forint/liter körül alakul. A héten a mérséklődő olajár és a gyengébb forint egymás hatását részben ellensúlyozhatja. A benzin esetében ezért inkább stagnálás vagy kisebb, 0–3 forintos változás várható, az átlagár várhatóan 579–585 forint/liter között alakulhat. A gázolaj esetében a jelenlegi piaci folyamatok szintén visszafogott ármozgást vetítenek előre. A dízel ára várhatóan 682–688 forint/liter közötti sávban maradhat, jelentősebb változás nélkül. Amennyiben a Brent ára tovább csökken, és a forint árfolyama stabilizálódik, kisebb ármérséklődés is elképzelhető. Egy újabb olajár-emelkedés vagy további forintgyengülés azonban megállíthatja ezt a folyamatot. Összességében az 50. héten inkább stagnáló, legfeljebb néhány forintos üzemanyagár-változásra számíthatunk a hazai töltőállomásokon. Üzemanyagár-változás– 2026-12-10 Csütörtökön a 95-ös benzin országos átlagára változatlan maradt, a gázolajé viszont tovább csökkent, literenként 4 forinttal az előző naphoz képest. A hét második felében a gázolaj áránál továbbra is lefelé irányuló elmozdulás figyelhető meg, míg a benzin átlagára az előző napi csökkenést követően stabilizálódott. A mai árak alapján a következő országos átlagárakkal számolhatnak az autósok: 95-ös benzin: 585 Ft/liter Gázolaj: 674 Ft/liter",
   "change": 0,
   "prices": [
-    {
-      "date": "2026-10-21",
-      "average": 645,
-      "shell": {
-        "type": "premium-benzin-e10",
-        "price": 686.0
-      },
-      "omv": {
-        "type": "100-benzin-e5",
-        "price": 729.0
-      },
-      "mol": {
-        "type": "100-benzin-e5",
-        "price": 730.0
-      },
-      "auchan": {
-        "type": "100-benzin-e5",
-        "price": 705.0
-      }
-    },
     {
       "date": "2026-10-22",
       "average": 645,
@@ -984,6 +964,26 @@
     },
     {
       "date": "2026-12-09",
+      "average": 582,
+      "shell": {
+        "type": "premium-benzin-e10",
+        "price": 626.0
+      },
+      "omv": {
+        "type": "100-benzin-e5",
+        "price": 668.0
+      },
+      "mol": {
+        "type": "100-benzin-e5",
+        "price": 669.0
+      },
+      "auchan": {
+        "type": "100-benzin-e5",
+        "price": 645.0
+      }
+    },
+    {
+      "date": "2026-12-10",
       "average": 582,
       "shell": {
         "type": "premium-benzin-e10",
