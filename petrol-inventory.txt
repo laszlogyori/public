@@ -1,5 +1,5 @@
 {
-  "text": "Csütörtökön tovább csökkent mindkét üzemanyag országos átlagára. A 95-ös benzin literenként 2 forinttal, a gázolaj szintén 2 forinttal lett olcsóbb az előző naphoz képest. A hét második felében is folytatódik az ármérséklődés, így a legutóbbi napokban mindkét üzemanyagtípusnál lefelé mozdultak az átlagárak. A hazai üzemanyagárak aktuális országos átlaga a következőképpen alakul: 95-ös benzin: 579 Ft/liter Gázolaj: 662 Ft/liter",
+  "text": "Pénteken nem változtak az üzemanyagok országos átlagárai, így a benzin és a gázolaj ára is az előző napi szinten maradt. A hét utolsó munkanapján megállt az elmúlt napok árcsökkenése, így a hétvége előtt mindkét üzemanyagtípusnál változatlan árakkal számolhatnak az autósok. A pénteki országos árösszesítés a következő átlagokat mutatja: 95-ös benzin: 579 Ft/liter Gázolaj: 662 Ft/liter",
   "change": 0,
   "prices": [
     {
