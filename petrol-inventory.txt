@@ -3,26 +3,6 @@
   "change": 0,
   "prices": [
     {
-      "date": "2026-11-01",
-      "average": 642,
-      "shell": {
-        "type": "premium-benzin-e10",
-        "price": 679.0
-      },
-      "omv": {
-        "type": "100-benzin-e5",
-        "price": 723.0
-      },
-      "mol": {
-        "type": "100-benzin-e5",
-        "price": 724.0
-      },
-      "auchan": {
-        "type": "100-benzin-e5",
-        "price": 711.0
-      }
-    },
-    {
       "date": "2026-11-02",
       "average": 640,
       "shell": {
@@ -984,6 +964,26 @@
     },
     {
       "date": "2026-12-20",
+      "average": 579,
+      "shell": {
+        "type": "premium-benzin-e10",
+        "price": 620.0
+      },
+      "omv": {
+        "type": "100-benzin-e5",
+        "price": 662.0
+      },
+      "mol": {
+        "type": "100-benzin-e5",
+        "price": 663.0
+      },
+      "auchan": {
+        "type": "100-benzin-e5",
+        "price": 631.0
+      }
+    },
+    {
+      "date": "2026-12-21",
       "average": 579,
       "shell": {
         "type": "premium-benzin-e10",
