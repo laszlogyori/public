@@ -1,5 +1,5 @@
 {
-  "text": "Pénteken nem változtak az üzemanyagok országos átlagárai, így a benzin és a gázolaj ára is az előző napi szinten maradt. A hét utolsó munkanapján megállt az elmúlt napok árcsökkenése, így a hétvége előtt mindkét üzemanyagtípusnál változatlan árakkal számolhatnak az autósok. A pénteki országos árösszesítés a következő átlagokat mutatja: 95-ös benzin: 579 Ft/liter Gázolaj: 662 Ft/liter",
+  "text": "Hétfőn nem változtak az üzemanyagok országos átlagárai, így a benzin és a gázolaj ára is a pénteki szinten maradt. A hét első napján egyelőre nem történt újabb árelmozdulás a hazai üzemanyagpiacon, mindkét üzemanyagtípusnál a múlt hét végi árszint érvényesül. A hétfői árak alapján a következő országos átlagárakkal találkozhatnak az autósok: 95-ös benzin: 579 Ft/liter Gázolaj: 662 Ft/liter",
   "change": 0,
   "prices": [
     {

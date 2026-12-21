@@ -166,7 +166,7 @@
   },
   {
     "name": "2029/B",
-    "bidPrice": 0.9995,
+    "bidPrice": 1.0,
     "accruedInterest": 0.004431
   },
   {
@@ -366,7 +366,7 @@
   },
   {
     "name": "2051/G",
-    "bidPrice": 0.761653,
+    "bidPrice": 0.76271,
     "accruedInterest": 0.025973000000000003
   }
 ]
