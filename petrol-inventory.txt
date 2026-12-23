@@ -1,6 +1,6 @@
 {
-  "text": "Kedden mindkét üzemanyag országos átlagára emelkedett. A 95-ös benzin literenként 2 forinttal, a gázolaj pedig szintén 2 forinttal drágult az előző naphoz képest. A hét eleji változatlan árszint után mindkét üzemanyagtípusnál felfelé mozdultak az átlagárak. A legfrissebb hazai árösszesítés alapján így alakulnak az aktuális országos átlagárak: 95-ös benzin: 581 Ft/liter Gázolaj: 664 Ft/liter",
-  "change": 0,
+  "text": "Szerdán a 95-ös benzin országos átlagára literenként 1 forinttal emelkedett, míg a gázolaj ára változatlan maradt az előző naphoz képest. A karácsonyi ünnepek előtt sokan útnak indulnak, ezért érdemes még az utazás előtt ellenőrizni az üzemanyagszintet, valamint tájékozódni a kiválasztott töltőállomás ünnepi nyitvatartásáról. Az egyes kutak nyitvatartása az ünnepi időszakban eltérhet a megszokottól. Az ünnepek előtti napon az alábbi országos átlagárakkal számolhatnak az autósok: 95-ös benzin: 582 Ft/liter Gázolaj: 664 Ft/liter",
+  "change": 1,
   "prices": [
     {
       "date": "2026-11-04",
@@ -984,18 +984,18 @@
     },
     {
       "date": "2026-12-23",
-      "average": 581,
+      "average": 582,
       "shell": {
         "type": "premium-benzin-e10",
-        "price": 622.0
+        "price": 624.0
       },
       "omv": {
         "type": "100-benzin-e5",
-        "price": 664.0
+        "price": 666.0
       },
       "mol": {
         "type": "100-benzin-e5",
-        "price": 665.0
+        "price": 667.0
       },
       "auchan": {
         "type": "100-benzin-e5",
