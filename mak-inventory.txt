@@ -86,7 +86,7 @@
   },
   {
     "name": "2028/B",
-    "bidPrice": 0.9863590000000001,
+    "bidPrice": 0.9862439999999999,
     "accruedInterest": 0.034644
   },
   {
@@ -131,7 +131,7 @@
   },
   {
     "name": "2028/A",
-    "bidPrice": 1.016656,
+    "bidPrice": 1.016486,
     "accruedInterest": 0.012575000000000001
   },
   {
@@ -176,7 +176,7 @@
   },
   {
     "name": "2029/C",
-    "bidPrice": 1.003785,
+    "bidPrice": 1.003523,
     "accruedInterest": 0.005096000000000001
   },
   {
@@ -201,7 +201,7 @@
   },
   {
     "name": "2030/A",
-    "bidPrice": 0.908347,
+    "bidPrice": 0.9080469999999999,
     "accruedInterest": 0.010685
   },
   {
@@ -256,7 +256,7 @@
   },
   {
     "name": "2031/B",
-    "bidPrice": 1.034292,
+    "bidPrice": 1.033892,
     "accruedInterest": 0.029404
   },
   {
@@ -266,7 +266,7 @@
   },
   {
     "name": "2031/A",
-    "bidPrice": 0.8938339999999999,
+    "bidPrice": 0.8930710000000001,
     "accruedInterest": 0.0060550000000000005
   },
   {
@@ -281,7 +281,7 @@
   },
   {
     "name": "2032/G",
-    "bidPrice": 0.94035,
+    "bidPrice": 0.939478,
     "accruedInterest": 0.026629999999999997
   },
   {
@@ -296,7 +296,7 @@
   },
   {
     "name": "2032/A",
-    "bidPrice": 0.9476819999999999,
+    "bidPrice": 0.946739,
     "accruedInterest": 0.004555
   },
   {
@@ -306,17 +306,17 @@
   },
   {
     "name": "2033/A",
-    "bidPrice": 0.815801,
+    "bidPrice": 0.8148909999999999,
     "accruedInterest": 0.015596
   },
   {
     "name": "2033/C",
-    "bidPrice": 1.009309,
+    "bidPrice": 1.00877,
     "accruedInterest": 0.037808
   },
   {
     "name": "2034/A",
-    "bidPrice": 0.79131,
+    "bidPrice": 0.7902790000000001,
     "accruedInterest": 0.011712
   },
   {
@@ -331,7 +331,7 @@
   },
   {
     "name": "2035/A",
-    "bidPrice": 1.080058,
+    "bidPrice": 1.079348,
     "accruedInterest": 0.012658
   },
   {
@@ -351,22 +351,22 @@
   },
   {
     "name": "2038/C",
-    "bidPrice": 0.978596,
+    "bidPrice": 0.976972,
     "accruedInterest": 0.011452
   },
   {
     "name": "2038/A",
-    "bidPrice": 0.768503,
+    "bidPrice": 0.767788,
     "accruedInterest": 0.005178
   },
   {
     "name": "2041/A",
-    "bidPrice": 0.7315900000000001,
+    "bidPrice": 0.7300230000000001,
     "accruedInterest": 0.020384000000000003
   },
   {
     "name": "2051/G",
-    "bidPrice": 0.7585999999999999,
+    "bidPrice": 0.757551,
     "accruedInterest": 0.026848999999999998
   }
 ]

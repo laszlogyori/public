@@ -1,5 +1,5 @@
 {
-  "text": "Szerdán a 95-ös benzin országos átlagára literenként 1 forinttal emelkedett, míg a gázolaj ára változatlan maradt az előző naphoz képest. A karácsonyi ünnepek előtt sokan útnak indulnak, ezért érdemes még az utazás előtt ellenőrizni az üzemanyagszintet, valamint tájékozódni a kiválasztott töltőállomás ünnepi nyitvatartásáról. Az egyes kutak nyitvatartása az ünnepi időszakban eltérhet a megszokottól. Az ünnepek előtti napon az alábbi országos átlagárakkal számolhatnak az autósok: 95-ös benzin: 582 Ft/liter Gázolaj: 664 Ft/liter",
+  "text": "Kedden nem változtak az üzemanyagok országos átlagárai, így a benzin és a gázolaj ára is a legutóbb közölt szinten maradt. A karácsonyi ünnepeket követően egyelőre nem történt újabb árelmozdulás a hazai üzemanyagpiacon. Az év utolsó napjaihoz közeledve mindkét üzemanyagtípusnál változatlan átlagárakkal számolhatnak az autósok. Az aktuális országos átlagárak a következőképpen alakulnak: 95-ös benzin: 582 Ft/liter Gázolaj: 664 Ft/liter",
   "change": 0,
   "prices": [
     {
