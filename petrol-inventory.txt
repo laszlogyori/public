@@ -1,6 +1,6 @@
 {
-  "text": "Szilveszter napján mindkét üzemanyag országos átlagára csökkent. A 95-ös benzin literenként 1 forinttal, a gázolaj pedig 4 forinttal lett olcsóbb az előző naphoz képest. Az év utolsó napján tehát mindkét üzemanyagtípusnál mérséklődés tapasztalható. A 2027-es év előtt érdemes az ünnepi utazásokhoz szükséges tankolást is megtervezni, és figyelembe venni a töltőállomások eltérő nyitvatartását. Az év utolsó napján az alábbi országos átlagárakkal számolhatnak az autósok: 95-ös benzin: 584 Ft/liter Gázolaj: 660 Ft/liter",
-  "change": 0,
+  "text": "Pénteken, az új év első napján mindkét üzemanyag országos átlagára tovább csökkent. A 95-ös benzin literenként 3 forinttal, a gázolaj pedig 6 forinttal lett olcsóbb az előző naphoz képest. Az év első napján tehát mindkét üzemanyagtípusnál mérséklődéssel indul az esztendő. A gázolaj ára ezúttal nagyobb mértékben csökkent, mint a benziné. Az új év első napján a következő országos átlagárakkal találkozhatnak az autósok: 95-ös benzin: 581 Ft/liter Gázolaj: 654 Ft/liter",
+  "change": -3,
   "prices": [
     {
       "date": "2026-11-13",
@@ -984,22 +984,22 @@
     },
     {
       "date": "2027-01-01",
-      "average": 584,
+      "average": 581,
       "shell": {
         "type": "premium-benzin-e10",
-        "price": 625.0
+        "price": 622.0
       },
       "omv": {
         "type": "100-benzin-e5",
-        "price": 667.0
+        "price": 664.0
       },
       "mol": {
         "type": "100-benzin-e5",
-        "price": 668.0
+        "price": 665.0
       },
       "auchan": {
         "type": "100-benzin-e5",
-        "price": 640.0
+        "price": 637.0
       }
     }
   ]
