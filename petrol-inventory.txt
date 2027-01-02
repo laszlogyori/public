@@ -1,27 +1,7 @@
 {
   "text": "Pénteken, az új év első napján mindkét üzemanyag országos átlagára tovább csökkent. A 95-ös benzin literenként 3 forinttal, a gázolaj pedig 6 forinttal lett olcsóbb az előző naphoz képest. Az év első napján tehát mindkét üzemanyagtípusnál mérséklődéssel indul az esztendő. A gázolaj ára ezúttal nagyobb mértékben csökkent, mint a benziné. Az új év első napján a következő országos átlagárakkal találkozhatnak az autósok: 95-ös benzin: 581 Ft/liter Gázolaj: 654 Ft/liter",
-  "change": -3,
+  "change": 0,
   "prices": [
-    {
-      "date": "2026-11-13",
-      "average": 598,
-      "shell": {
-        "type": "premium-benzin-e10",
-        "price": 636.0
-      },
-      "omv": {
-        "type": "100-benzin-e5",
-        "price": 680.0
-      },
-      "mol": {
-        "type": "100-benzin-e5",
-        "price": 681.0
-      },
-      "auchan": {
-        "type": "100-benzin-e5",
-        "price": 653.0
-      }
-    },
     {
       "date": "2026-11-14",
       "average": 598,
@@ -984,6 +964,26 @@
     },
     {
       "date": "2027-01-01",
+      "average": 581,
+      "shell": {
+        "type": "premium-benzin-e10",
+        "price": 622.0
+      },
+      "omv": {
+        "type": "100-benzin-e5",
+        "price": 664.0
+      },
+      "mol": {
+        "type": "100-benzin-e5",
+        "price": 665.0
+      },
+      "auchan": {
+        "type": "100-benzin-e5",
+        "price": 637.0
+      }
+    },
+    {
+      "date": "2027-01-02",
       "average": 581,
       "shell": {
         "type": "premium-benzin-e10",
